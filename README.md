@@ -56,7 +56,7 @@ Tedcub-9B is quantized to **`Q4_K_M` (`5,831,992,640 bytes` / `5.43 GiB`)** and 
 ## Quick Start
 
 ### Option A: Run Directly from Hugging Face via Ollama
-*(Available once the Hugging Face weights are published at `hooosberg/tedcub-9b`)*
+*(Weights live at [`hooosberg/tedcub-9b`](https://huggingface.co/hooosberg/tedcub-9b))*
 
 ```bash
 ollama run hf.co/hooosberg/tedcub-9b:Q4_K_M

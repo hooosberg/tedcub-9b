@@ -56,7 +56,7 @@
 ## 快速上手
 
 ### 方式一：通过 Ollama 直接拉取 Hugging Face 模型
-*（Hugging Face 权重上线 `hooosberg/tedcub-9b` 后可直接执行）*
+*（权重已上线 [`hooosberg/tedcub-9b`](https://huggingface.co/hooosberg/tedcub-9b)，可直接执行）*
 
 ```bash
 ollama run hf.co/hooosberg/tedcub-9b:Q4_K_M
