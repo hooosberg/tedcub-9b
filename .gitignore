@@ -1,0 +1,5 @@
+# Keep large GGUF weights out of GitHub (hosted on Hugging Face)
+*.gguf
+*.bin
+*.safetensors
+.DS_Store

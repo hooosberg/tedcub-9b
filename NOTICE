@@ -1,0 +1,13 @@
+Tedcub-9B
+Copyright 2026 Hooosberg (https://github.com/hooosberg)
+
+This product is a fine-tuned derivative of Qwen/Qwen3.5-9B, originally developed
+by the Qwen Team (Alibaba Cloud) and licensed under the Apache License, Version 2.0:
+  https://huggingface.co/Qwen/Qwen3.5-9B
+
+Changes made in this derivative:
+  - Fine-tuned with pure bf16 LoRA (r=32, alpha=64, max_seq_length=8192,
+    assistant-only loss masking) on privacy-audited multi-turn tool-calling
+    trajectories tailored for Tedcub, SOP.md, and AgentLimb workflows.
+  - Exported and quantized to Q4_K_M GGUF for local Ollama deployment.
+  - Bundled with an Ollama Modelfile and model documentation.
