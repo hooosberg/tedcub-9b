@@ -18,6 +18,8 @@ tags:
   - tedcub
   - agentlimb
   - local-llm
+  - lora
+  - mcp
 model-index:
   - name: tedcub-9b
     results: []
